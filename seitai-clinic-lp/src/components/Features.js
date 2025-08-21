@@ -14,7 +14,7 @@ const Features = () => {
       text: '他のお客様と顔を合わせることなく、リラックスして施術を受けられるプライベート空間をご用意しております。'
     },
     {
-      img: 'https://placehold.co/600x400/a2e6b8/ffffff?text=Root+Cause+Analysis',
+      img: '/images/clinic-image-2.png',
       title: '痛みの根本原因を徹底分析',
       text: '丁寧なカウンセリングと検査で、一時的な緩和ではなく、痛みの根本原因にアプローチし、再発しない体づくりを目指します。'
     }

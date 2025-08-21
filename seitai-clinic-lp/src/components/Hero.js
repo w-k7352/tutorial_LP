@@ -3,7 +3,7 @@ import { Container, Button } from 'react-bootstrap';
 
 const Hero = () => {
   const heroStyle = {
-    backgroundImage: `url(https://placehold.co/1200x600/a2e6b8/ffffff?text=Serene+Clinic+Image)`,
+    backgroundImage: `url(/images/clinic-image-2.png)`,
     backgroundSize: 'cover',
     backgroundPosition: 'center',
     color: '#fff',

@@ -19,7 +19,7 @@ const Pricing = () => {
             </ListGroup.Item>
             <ListGroup.Item className="d-flex justify-content-between align-items-center">
               【初回限定】Web予約特別価格
-              <span className="fw-bold text-danger">4,980円</span>
+              <span className="fw-bold text-danger">3,980円</span>
             </ListGroup.Item>
           </ListGroup>
           <Card.Body className="text-center">
